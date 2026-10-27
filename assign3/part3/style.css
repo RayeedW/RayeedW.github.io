@@ -37,12 +37,18 @@ img {
 nav {
   background-color: black;
   padding: 0.5em;
+  /* Scrolls with the page, then sticks to the top of the viewport */
+  position: sticky;
+  top: 0;
 }
 
 nav ul {
   margin: 0;
   padding: 0;
   list-style: none;
+  /* Items in a row, equal space between, half-size space at each end */
+  display: flex;
+  justify-content: space-around;
 }
 
 nav a {

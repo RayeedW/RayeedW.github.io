@@ -40,3 +40,45 @@ footer {
 footer p {
   text-align: center;
 }
+
+
+/* Fonts (Bevan and Merriweather are loaded by the <link> tags in index.html) */
+
+html {
+  font-family: "Merriweather", Georgia, serif;
+}
+
+h1,
+h2 {
+  font-family: "Bevan", Georgia, serif;
+  font-weight: normal; /* Bevan only has one weight; this avoids fake bold */
+}
+
+/* General text styling */
+
+h1 {
+  font-size: 3rem;
+  text-align: center;
+  letter-spacing: 3px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 0;
+  letter-spacing: 1px;
+}
+
+p,
+li {
+  font-size: 1rem;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+section h2 + p {
+  text-indent: 2rem;
+}
