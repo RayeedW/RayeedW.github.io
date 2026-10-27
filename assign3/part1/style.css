@@ -44,3 +44,25 @@ h2 {
   color: darkslategray;
   font-weight: bold;
 }
+
+
+/* Link styles */
+
+a {
+  color: green;
+}
+
+a:hover,
+a:focus {
+  color: darkgreen;
+  text-decoration: none;
+}
+
+/* Extra: footer */
+
+footer {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  text-align: center;
+  color: darkslategray;
+}

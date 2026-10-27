@@ -124,3 +124,39 @@ ul {
 ol {
   list-style-type: lower-roman;
 }
+
+
+/* Navigation menu styling */
+
+nav ul {
+  padding-left: 0;
+}
+
+nav li {
+  list-style-type: none;
+  margin-bottom: 1rem;
+}
+
+nav li a {
+  display: block;
+  font-family: "Bevan", Georgia, serif;
+  font-weight: normal;
+  font-size: 1.1rem;
+  line-height: 3.5;
+  letter-spacing: 1px;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid #aa6666;
+}
+
+nav li a:focus,
+nav li a:hover {
+  color: white;
+  background-color: #aa6666;
+}
+
+nav li a:active {
+  color: white;
+  background-color: black;
+}

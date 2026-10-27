@@ -66,6 +66,10 @@ nav a {
   list-style: none;
   margin: 0;
   padding: 0;
+  /* Two equal columns with a 5px gap */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
 }
 
 .feature {
