@@ -82,3 +82,45 @@ footer p {
 section h2 + p {
   text-indent: 2rem;
 }
+
+
+/* Link styling */
+
+a {
+  outline: none;
+}
+
+a:link,
+a:visited {
+  color: #aa6666;
+}
+
+a:focus,
+a:hover {
+  color: #773333;
+  text-decoration: none;
+}
+
+/* External links get an icon on the right */
+a[href^="http"] {
+  padding-right: 16px;
+  background: url("external-link-52.png") no-repeat right center;
+  background-size: 14px 14px;
+}
+
+/* List styling */
+
+p,
+ul,
+ol {
+  margin: 1rem 0;
+  line-height: 1.6;
+}
+
+ul {
+  list-style-type: square;
+}
+
+ol {
+  list-style-type: lower-roman;
+}
