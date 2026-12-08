@@ -28,61 +28,89 @@ Feedback form for the little house in the woods, with radio buttons, checkboxes,
       src="https://mdn.github.io/shared-assets/images/examples/learn/woodland-strip.jpg"
       alt="">
 
-    --
+    <form>
+      <h2>Facilities</h2>
 
-    <h2>Facilities</h2>
+      <fieldset>
+        <legend>Was the porridge</legend>
 
-    Was the porridge
-    Too hot?
-    Too cold?
-    Just right?
+        <input type="radio" id="porridge-1" name="porridge" value="hot" checked>
+        <label for="porridge-1">Too hot?</label>
 
-    Were the beds
-    Too hard?
-    Too soft?
-    Just right?
+        <input type="radio" id="porridge-2" name="porridge" value="cold">
+        <label for="porridge-2">Too cold?</label>
 
-    Describe the chairs (select all you agree with)
-    Comfy
-    Luxurious
-    Hi-tech
-    Pretty
-    Majestic
+        <input type="radio" id="porridge-3" name="porridge" value="right">
+        <label for="porridge-3">Just right?</label>
+      </fieldset>
 
-    --
+      <fieldset>
+        <legend>Were the beds</legend>
 
-    <h2>About your hosts</h2>
+        <input type="radio" id="beds-1" name="beds" value="hard" checked>
+        <label for="beds-1">Too hard?</label>
 
-    Who's your favorite bear?
-    Papa bear
-    Mama bear
-    Junior
-    Dozer
+        <input type="radio" id="beds-2" name="beds" value="soft">
+        <label for="beds-2">Too soft?</label>
 
-    Which greeting did you prefer?
-    Wave
-    Friendly greeting
-    Growl
-    Claw marks in the door
+        <input type="radio" id="beds-3" name="beds" value="right">
+        <label for="beds-3">Just right?</label>
+      </fieldset>
 
-    --
+      <fieldset>
+        <legend>Describe the chairs (select all you agree with)</legend>
 
-    <h2>Any other feedback?</h2>
+        <input type="checkbox" id="comfy" name="comfy">
+        <label for="comfy">Comfy</label>
 
-    Give us your comments
+        <input type="checkbox" id="luxurious" name="luxurious">
+        <label for="luxurious">Luxurious</label>
 
-    --
+        <input type="checkbox" id="hi-tech" name="hi-tech">
+        <label for="hi-tech">Hi-tech</label>
 
-    <h2>Your details</h2>
+        <input type="checkbox" id="pretty" name="pretty">
+        <label for="pretty">Pretty</label>
 
-    Name
-    Email
-    Phone
+        <input type="checkbox" id="majestic" name="majestic">
+        <label for="majestic">Majestic</label>
+      </fieldset>
 
-    --
+      <h2>About your hosts</h2>
 
-    Submit
+      <label for="favorite">Who's your favorite bear?</label>
+      <select name="favorite" id="favorite">
+        <option value="papa">Papa bear</option>
+        <option value="mama">Mama bear</option>
+        <option value="junior">Junior</option>
+        <option value="dozer">Dozer</option>
+      </select>
 
-    --
+      <label for="greeting">Which greeting did you prefer?</label>
+      <select name="greeting" id="greeting">
+        <option value="wave">Wave</option>
+        <option value="friendly">Friendly greeting</option>
+        <option value="growl">Growl</option>
+        <option value="claw">Claw marks in the door</option>
+      </select>
+
+      <h2>Any other feedback?</h2>
+
+      <label for="comments">Give us your comments</label>
+      <textarea id="comments" name="comments"></textarea>
+
+      <h2>Your details</h2>
+
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone">
+
+      <button>Submit</button>
+    </form>
   </body>
 </html>

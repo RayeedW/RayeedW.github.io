@@ -13,5 +13,15 @@ document.querySelectorAll("form").forEach((form) => {
     // Collect every answer in the form and show it in the console
     const answers = Object.fromEntries(new FormData(form));
     console.log("Feedback received:", answers);
+
+    // Tell the visitor their feedback was received
+    let thanks = form.querySelector(".thanks");
+    if (!thanks) {
+      thanks = document.createElement("p");
+      thanks.className = "thanks";
+      thanks.setAttribute("role", "status");
+      form.append(thanks);
+    }
+    thanks.textContent = "Thank you for your feedback!";
   });
 });

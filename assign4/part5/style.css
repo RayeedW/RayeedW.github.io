@@ -124,3 +124,20 @@ a:hover,
 a:focus {
   color: #4b004b;
 }
+
+/* Clear outline when a form control is reached with the keyboard */
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid purple;
+  outline-offset: 2px;
+}
+
+/* Thank-you message shown after the form is submitted */
+
+.thanks {
+  text-align: center;
+  font-weight: bold;
+  color: purple;
+}
