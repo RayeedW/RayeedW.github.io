@@ -1,22 +1,28 @@
-<!doctype html>
-<html lang="en-US">
-  <head>
-    <meta charset="utf-8" />
-    <title>Silly story generator</title>
-    <link href="style.css" rel="stylesheet" />
-    <script src="main.js" defer></script>
-  </head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+Name: Rayeed Wadud
+File: index.html
+Date: 7 December 2026
+Silly story generator: builds a random story using a custom name and US or UK units.
+-->
+<title>Silly story generator</title>
+<link href="style.css" rel="stylesheet">
+<script src="main.js" defer></script>
+</head>
   <body>
     <div>
       <label for="custom-name">Enter custom name:</label>
-      <input id="custom-name" type="text" placeholder="" />
+      <input id="custom-name" type="text" placeholder="">
     </div>
     <fieldset>
       <legend>Choose locale:</legend>
       <label for="us">US</label
-      ><input id="us" type="radio" name="uk-us" value="us" checked />
+      ><input id="us" type="radio" name="uk-us" value="us" checked>
       <label for="uk">UK</label
-      ><input id="uk" type="radio" name="uk-us" value="uk" />
+      ><input id="uk" type="radio" name="uk-us" value="uk">
     </fieldset>
     <div>
       <button class="generate">Generate random story</button>

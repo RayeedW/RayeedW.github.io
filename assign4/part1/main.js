@@ -1,3 +1,10 @@
+/*
+Name: Rayeed Wadud
+File: main.js
+Date: 7 December 2026
+Builds a random silly story. Supports a custom name and US or UK units.
+*/
+
 // Complete variable definitions and random functions
 
 const customName = document.getElementById("custom-name");
