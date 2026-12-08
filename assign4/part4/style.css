@@ -22,3 +22,9 @@ h1 {
   color: transparent;
   text-shadow: 0 0 4px white;
 }
+
+/* A canvas is inline by default, which leaves a gap under it */
+
+canvas {
+  display: block;
+}
