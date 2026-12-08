@@ -10,6 +10,10 @@ Bouncing balls with a Shape parent class, a user-controlled evil circle and a ba
 const canvas = document.querySelector("canvas");
 const ctx = canvas.getContext("2d");
 
+// the paragraph that shows how many balls are left
+const para = document.querySelector("p");
+let count = 0;
+
 const width = (canvas.width = window.innerWidth);
 const height = (canvas.height = window.innerHeight);
 
@@ -145,6 +149,8 @@ class EvilCircle extends Shape {
 
         if (distance < this.size + ball.size) {
           ball.exists = false;
+          count--;
+          para.textContent = `Ball count: ${count}`;
         }
       }
     }
@@ -167,6 +173,8 @@ while (balls.length < 25) {
   );
 
   balls.push(ball);
+  count++;
+  para.textContent = `Ball count: ${count}`;
 }
 
 const evil = new EvilCircle(random(0, width), random(0, height));

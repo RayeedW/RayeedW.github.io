@@ -29,3 +29,13 @@ h1 {
 canvas {
   display: block;
 }
+
+/* Ball counter, shown under the title in the top right corner */
+
+p {
+  position: absolute;
+  margin: 0;
+  top: 35px;
+  right: 5px;
+  color: #aaaaaa;
+}
