@@ -22,6 +22,10 @@ h1 {
 
   color: transparent;
   text-shadow: 0 0 4px white;
+
+  /* The title is decoration: don't let it get in the way of the mouse */
+  pointer-events: none;
+  user-select: none;
 }
 
 /* A canvas is inline by default, which leaves a gap under it */
