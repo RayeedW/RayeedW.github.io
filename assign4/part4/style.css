@@ -1,15 +1,14 @@
-html, body {
-  margin: 0;
-}
-
-html {
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  height: 100%;
-}
+/*
+Name: Rayeed Wadud
+File: style.css
+Date: 7 December 2026
+Stylesheet for the bouncing balls demo with the evil circle and ball counter.
+*/
 
 body {
+  margin: 0;
   overflow: hidden;
-  height: inherit;
+  height: 100%;
 }
 
 h1 {
