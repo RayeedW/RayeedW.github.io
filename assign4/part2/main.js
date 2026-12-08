@@ -35,4 +35,13 @@ for (const image of images) {
   // tabIndex 0 lets keyboard users tab to the thumbnail
   newImage.tabIndex = 0;
   thumbBar.appendChild(newImage);
+  // Show the thumbnail at full size when it is clicked
+  newImage.addEventListener("click", updateDisplayedImage);
+}
+
+// Copy the clicked thumbnail's source and alt text to the large image
+
+function updateDisplayedImage(e) {
+  displayedImage.src = e.target.src;
+  displayedImage.alt = e.target.alt;
 }

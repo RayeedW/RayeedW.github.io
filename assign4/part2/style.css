@@ -69,3 +69,14 @@ button:focus {
 .displayed-img {
   display: block;
 }
+
+/* Thumbnails fade in when hovered or focused */
+
+.thumb-bar img {
+  opacity: 0.85;
+}
+
+.thumb-bar img:hover,
+.thumb-bar img:focus {
+  opacity: 1;
+}
