@@ -63,3 +63,9 @@ button:focus {
 .thumb-bar img:focus {
   outline: 2px solid blue;
 }
+
+/* Remove the small gap under the large image */
+
+.displayed-img {
+  display: block;
+}
