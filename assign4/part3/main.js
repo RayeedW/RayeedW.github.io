@@ -1,3 +1,10 @@
+/*
+Name: Rayeed Wadud
+File: main.js
+Date: 7 December 2026
+Bouncing balls: a Ball class that draws, moves and detects collisions on a canvas.
+*/
+
 // setup canvas
 
 const canvas = document.querySelector("canvas");
@@ -12,8 +19,8 @@ function random(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;
 }
 
-// function to generate random color
+// function to generate random RGB color value
 
 function randomRGB() {
-  return `rgb(${random(0, 255)},${random(0, 255)},${random(0, 255)})`;
+  return `rgb(${random(0, 255)} ${random(0, 255)} ${random(0, 255)})`;
 }
