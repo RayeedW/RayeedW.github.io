@@ -80,3 +80,9 @@ button:focus {
 .thumb-bar img:focus {
   opacity: 1;
 }
+
+/* Smooth change when the Darken/Lighten button is pressed */
+
+.overlay {
+  transition: background-color 0.3s ease;
+}

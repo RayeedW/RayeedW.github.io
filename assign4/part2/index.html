@@ -9,6 +9,7 @@ Date: 7 December 2026
 JavaScript image gallery with clickable thumbnails and a darken/lighten button.
 -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A JavaScript image gallery with clickable thumbnails and a darken button.">
 <title>Image gallery</title>
 <link href="style.css" rel="stylesheet">
 <script src="main.js" defer></script>
@@ -23,10 +24,10 @@ JavaScript image gallery with clickable thumbnails and a darken/lighten button.
           src="https://mdn.github.io/shared-assets/images/examples/learn/gallery/pic1.jpg"
           alt="Closeup of a human eye">
         <div class="overlay"></div>
-        <button class="dark">Darken</button>
+        <button class="dark" type="button">Darken</button>
       </div>
 
-      <div class="thumb-bar"></div>
+      <div class="thumb-bar" role="group" aria-label="Thumbnails"></div>
     </main>
   </body>
 </html>
