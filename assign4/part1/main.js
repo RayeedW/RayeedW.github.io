@@ -38,13 +38,17 @@ function returnRandomStoryString() {
   return storyText;
 }
 
-// Event listener and partial generate function definition
+// Event listener and generate function definition
 
 generateBtn.addEventListener("click", generateStory);
 
 function generateStory() {
+  // A fresh copy of the story each time, so the button can be pressed again
+  let newStory = returnRandomStoryString();
+
   if (customName.value !== "") {
     const name = customName.value;
+    newStory = newStory.replace("Bob", name);
   }
 
   if (document.getElementById("uk").checked) {
@@ -52,7 +56,6 @@ function generateStory() {
     const temperature = Math.round(94);
   }
 
-  // TODO: replace "" with the correct expression
-  story.textContent = "";
+  story.textContent = newStory;
   story.style.visibility = "visible";
 }

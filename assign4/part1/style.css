@@ -46,3 +46,10 @@ button {
   padding: 8px 16px;
   cursor: pointer;
 }
+
+/* Page heading */
+
+h1 {
+  font-size: 1.6rem;
+  text-align: center;
+}
