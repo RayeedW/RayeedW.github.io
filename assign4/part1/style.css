@@ -53,3 +53,10 @@ h1 {
   font-size: 1.6rem;
   text-align: center;
 }
+
+/* Match the story colour when the button is hovered or focused */
+
+button:hover,
+button:focus {
+  background-color: #ffc125;
+}
