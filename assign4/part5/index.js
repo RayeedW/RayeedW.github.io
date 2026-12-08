@@ -23,5 +23,8 @@ document.querySelectorAll("form").forEach((form) => {
       form.append(thanks);
     }
     thanks.textContent = "Thank you for your feedback!";
+
+    // Clear the form so it is ready for the next visitor
+    form.reset();
   });
 });

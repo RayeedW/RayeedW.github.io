@@ -141,3 +141,11 @@ textarea:focus-visible {
   font-weight: bold;
   color: purple;
 }
+
+/* Put each label above its control on narrow screens */
+
+@media (max-width: 600px) {
+  .separator {
+    flex-direction: column;
+  }
+}
