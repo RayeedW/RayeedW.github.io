@@ -113,3 +113,14 @@ button:focus {
   background-color: #eeeeee;
   cursor: pointer;
 }
+
+/* Links in the opening paragraph */
+
+a {
+  color: purple;
+}
+
+a:hover,
+a:focus {
+  color: #4b004b;
+}
